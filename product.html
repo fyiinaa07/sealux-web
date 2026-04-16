@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sealux - Product</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Menghilangkan scrollbar pada menu navigasi tapi tetap bisa di-scroll */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white">
+
+    <div class="w-full bg-black py-2 border-b border-gray-800">
+        <p class="text-center text-sm tracking-[0.2em] uppercase font-light">
+            Express Worldwide Shipping
+        </p>
+    </div>
+
+    <header class="bg-black py-6 px-6 md:px-12 border-b border-gray-900">
+        <div class="container mx-auto flex items-center justify-between gap-6">
+
+            <div class="hidden lg:block flex-1"></div>
+
+            <div class="w-full lg:w-1/3 flex justify-center">
+                <a href="index.html" class="flex items-center space-x-3 md:space-x-4">
+                    <img src="assets/images/logo-sealux.png" alt="Logo Sealux"
+                        class="h-10 md:h-12 w-auto object-contain">
+                    <span
+                        class="text-xl md:text-2xl tracking-[0.25em] md:tracking-[0.3em] font-light uppercase text-white block">
+                        SEALUX
+                    </span>
+                </a>
+            </div>
+
+            <div class="flex-1 flex items-center justify-end space-x-4 md:space-x-6">
+                <div class="hidden md:flex items-center space-x-2 cursor-pointer border-r border-gray-800 pr-4">
+                    <img src="https://flagcdn.com/w20/kw.png" alt="Kuwait Flag" class="w-5">
+                    <span class="text-sm uppercase tracking-tight">Kuwait (KWD)</span>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <button class="hover:opacity-60 transition-opacity"><svg xmlns="http://www.w3.org/2000/svg"
+                            class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg></button>
+                    <button class="hover:opacity-60 transition-opacity"><svg xmlns="http://www.w3.org/2000/svg"
+                            class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg></button>
+                    <button class="hover:opacity-60 transition-opacity"><svg xmlns="http://www.w3.org/2000/svg"
+                            class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg></button>
+                    <button class="hover:opacity-60 transition-opacity"><svg xmlns="http://www.w3.org/2000/svg"
+                            class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-black py-4 overflow-x-auto no-scrollbar border-b border-gray-800">
+        <ul
+            class="flex items-center justify-start md:justify-center space-x-8 text-[11px] uppercase tracking-wider whitespace-nowrap px-6">
+            <li><a href="index.html" class="hover:text-gray-400">Shop All</a></li>
+            <li><a href="#" class="hover:text-gray-400">Limited Packages</a></li>
+            <li><a href="#" class="hover:text-gray-400">Dead Sea Mud</a></li>
+            <li><a href="#" class="hover:text-gray-400">Beauty Essentials</a></li>
+            <li><a href="#" class="hover:text-gray-400">Perfume & Glow</a></li>
+            <li><a href="#" class="hover:text-gray-400">Body Scrubs</a></li>
+            <li><a href="#" class="hover:text-gray-400">Salt & Bath</a></li>
+            <li><a href="#" class="hover:text-gray-400">Shop By Concern</a></li>
+        </ul>
+    </nav>
+
+    <section class="bg-white py-12 md:py-16 px-6 md:px-24">
+        <div class="container mx-auto max-w-7xl">
+
+            <nav
+                class="flex items-center space-x-2 text-sm uppercase tracking-[0.2em] text-gray-400 mb-10 pb-4 border-b border-gray-50">
+                <a href="index.html" class="hover:text-black transition">Home</a>
+                <span class="text-gray-300">•</span>
+                <a href="#" class="hover:text-black transition">Category</a>
+                <span class="text-gray-300">•</span>
+                <span class="text-black font-bold">Product</span>
+            </nav>
+
+            <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
+
+                <div class="hidden md:flex flex-col space-y-3 w-[70px] flex-shrink-0">
+                    <div class="aspect-square border border-black bg-[#F6F6F6] p-1 cursor-pointer rounded-sm">
+                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                    </div>
+                    <div
+                        class="aspect-square bg-[#F6F6F6] p-1 cursor-pointer opacity-40 hover:opacity-100 transition rounded-sm">
+                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                    </div>
+                    <div
+                        class="aspect-square bg-[#F6F6F6] p-1 cursor-pointer opacity-40 hover:opacity-100 transition rounded-sm">
+                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                    </div>
+                    <div
+                        class="aspect-square bg-[#F6F6F6] p-1 cursor-pointer opacity-40 hover:opacity-100 transition rounded-sm">
+                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                    </div>
+                </div>
+
+                <div
+                    class="flex-1 bg-[#F6F6F6] aspect-square relative flex items-center justify-center p-12 rounded-2xl overflow-hidden">
+                    <button
+                        class="absolute top-6 right-6 bg-white p-3 rounded-full shadow-sm text-black hover:scale-110 transition z-10">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                                stroke-width="1.2" />
+                        </svg>
+                    </button>
+                    <img id="mainImage" src="assets/images/body.png" class="w-full max-w-md object-contain">
+                </div>
+
+                <div class="w-full lg:w-[420px] flex flex-col lg:pr-6">
+                    <div class="mb-8">
+                        <span
+                            class="inline-block bg-black text-white text-xs font-bold uppercase tracking-widest px-3 py-1 mb-4 rounded-sm">Bestseller</span>
+                        <h1 class="text-3xl font-bold text-black leading-tight mb-2">Dead Sea Body Scrub (Arabica
+                            Coffee)</h1>
+                        <p class="text-gray-400 text-sm tracking-[0.2em] uppercase">6253346818554</p>
+                    </div>
+
+                    <div class="flex items-center justify-between mb-8">
+                        <div
+                            class="flex items-center space-x-8 border border-gray-200 rounded-full px-6 py-3 text-black">
+                            <button
+                                class="minus text-lg font-bold w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100">-</button>
+
+                            <span class="qty text-sm font-bold">1</span>
+
+                            <button
+                                class="plus text-lg font-bold w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100">+</button>
+                        </div>
+                        <span id="price" class="text-2xl font-bold text-black">$30 USD</span>
+                    </div>
+
+                    <button
+                        class="w-full bg-black text-white py-5 rounded-full text-[11px] font-bold uppercase tracking-[0.2em] mb-10 hover:bg-gray-900 transition active:scale-[0.98]">
+                        Add to Cart
+                    </button>
+
+                    <div class="border border-gray-100 rounded-2xl overflow-hidden mb-6">
+                        <div class="p-5 border-b border-gray-50 flex items-center space-x-4">
+                            <div class="w-10 h-10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    stroke-width="1.2">
+                                    <path
+                                        d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-[11px] font-bold uppercase text-black tracking-wider">Free Shipping</h4>
+                                <p class="text-sm text-gray-500">On Orders Above $50</p>
+                            </div>
+                        </div>
+                        <div class="p-5 flex items-center space-x-4">
+                            <div class="w-10 h-10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    stroke-width="1.2">
+                                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-[11px] font-bold uppercase text-black tracking-wider">Estimated Delivery
+                                    Times</h4>
+                                <p class="text-sm text-gray-500">3-5 Days</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="border border-gray-100 rounded-2xl p-6 flex flex-col items-start bg-white mb-10">
+                        <p class="text-sm font-bold text-black uppercase tracking-widest mb-4">Free Shipping</p>
+                        <div class="flex items-center space-x-4">
+                            <img src="assets/images/payment.png" class="h-4 object-contain" alt="Payments">
+                        </div>
+                    </div>
+
+                    <div class="bg-[#F6F6F6] p-8 rounded-[32px]">
+                        <h3 class="text-[12px] font-bold uppercase tracking-[0.15em] text-black mb-6">Frequently Bought
+                            Together</h3>
+
+                        <div class="space-y-4 mb-8">
+                            <div
+                                class="flex flex-col sm:flex-row sm:items-center justify-between bg-white p-4 rounded-2xl shadow-sm gap-4">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-16 h-16 bg-[#F6F6F6] rounded-xl p-2 flex items-center justify-center">
+                                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                                    </div>
+                                    <div>
+                                        <h4 class="text-[11px] font-extrabold text-black uppercase leading-tight">Dead
+                                            Sea Body Scrub</h4>
+                                        <p class="text-xs text-gray-400 mt-1 max-w-[180px] leading-relaxed">Your
+                                            Essential Step To Smooth, Radiant, Silky-Textured Skin.</p>
+                                    </div>
+                                </div>
+                                <div class="pr-2">
+                                    <input type="checkbox" checked
+                                        class="w-5 h-5 accent-black cursor-pointer rounded-md">
+                                </div>
+                            </div>
+
+                            <div
+                                class="flex flex-col sm:flex-row sm:items-center justify-between bg-white p-4 rounded-2xl shadow-sm gap-4">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-16 h-16 bg-[#F6F6F6] rounded-xl p-2 flex items-center justify-center">
+                                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                                    </div>
+                                    <div>
+                                        <h4 class="text-[11px] font-extrabold text-black uppercase leading-tight">Dead
+                                            Sea Body Scrub</h4>
+                                        <p class="text-xs text-gray-400 mt-1 max-w-[180px] leading-relaxed">Your
+                                            Essential Step To Smooth, Radiant, Silky-Textured Skin.</p>
+                                    </div>
+                                </div>
+                                <div class="pr-2">
+                                    <input type="checkbox" checked
+                                        class="w-5 h-5 accent-black cursor-pointer rounded-md">
+                                </div>
+                            </div>
+
+                            <div
+                                class="flex flex-col sm:flex-row sm:items-center justify-between bg-white p-4 rounded-2xl shadow-sm gap-4">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-16 h-16 bg-[#F6F6F6] rounded-xl p-2 flex items-center justify-center">
+                                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                                    </div>
+                                    <div>
+                                        <h4 class="text-[11px] font-extrabold text-black uppercase leading-tight">Dead
+                                            Sea Body Scrub</h4>
+                                        <p class="text-xs text-gray-400 mt-1 max-w-[180px] leading-relaxed">Your
+                                            Essential Step To Smooth, Radiant, Silky-Textured Skin.</p>
+                                    </div>
+                                </div>
+                                <div class="pr-2">
+                                    <input type="checkbox" checked
+                                        class="w-5 h-5 accent-black cursor-pointer rounded-md">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button
+                            class="w-full bg-black text-white py-5 rounded-full text-[11px] font-bold uppercase tracking-[0.2em] flex items-center justify-center hover:bg-gray-900 transition shadow-xl shadow-black/10">
+                            <span>Buy Combo</span>
+                            <span class="mx-2 opacity-30">•</span>
+                            <span>$43 USD</span>
+                            <span class="ml-2 line-through opacity-30 text-xs font-light">($80 USD)</span>
+                        </button>
+
+                        <div class="mt-12 space-y-4">
+
+                            <div class="border-t border-gray-200">
+                                <div class="border-b border-gray-200">
+                                    <button data-accordion class="w-full py-4 flex justify-between items-center group">
+                                        <span
+                                            class="text-[13px] font-bold uppercase tracking-widest text-black">Description</span>
+                                        <span class="text-xl font-light text-gray-400 group-hover:text-black">—</span>
+                                    </button>
+                                    <div class="pb-6">
+                                        <p class="text-[12px] text-gray-600 leading-relaxed max-w-md">
+                                            Lorem Ipsum Dolor Sit Amot, Consectetur Adipiscing Elit, Sed Do Eiusmod
+                                            Tempor Incididunt Ut Labore Et Dolore Magna Aliqua.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="border-b border-gray-200">
+                                    <button data-accordion class="w-full py-4 flex justify-between items-center group">
+                                        <span
+                                            class="text-[13px] font-bold uppercase tracking-widest text-gray-400 group-hover:text-black">Benefits
+                                            & Ingredients</span>
+                                        <span class="text-xl font-light text-gray-400 group-hover:text-black">+</span>
+                                    </button>
+                                </div>
+
+                                <div class="border-b border-gray-200">
+                                    <button data-accordion class="w-full py-4 flex justify-between items-center group">
+                                        <span
+                                            class="text-[13px] font-bold uppercase tracking-widest text-gray-400 group-hover:text-black">How
+                                            To Use</span>
+                                        <span class="text-xl font-light text-gray-400 group-hover:text-black">+</span>
+                                    </button>
+                                </div>
+
+                                <div class="border-b border-gray-200">
+                                    <button data-accordion class="w-full py-4 flex justify-between items-center group">
+                                        <span
+                                            class="text-[13px] font-bold uppercase tracking-widest text-gray-400 group-hover:text-black">Chemical
+                                            Results</span>
+                                        <span class="text-xl font-light text-gray-400 group-hover:text-black">+</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="mt-16">
+                                <h3 class="text-2xl font-bold text-black mb-8">See it in Action</h3>
+                                <div class="grid grid-cols-4 gap-4">
+                                    <div class="aspect-square bg-[#EAEAEA] rounded-xl"></div>
+                                    <div class="aspect-square bg-[#EAEAEA] rounded-xl"></div>
+                                    <div class="aspect-square bg-[#EAEAEA] rounded-xl"></div>
+                                    <div class="aspect-square bg-[#EAEAEA] rounded-xl"></div>
+                                </div>
+                            </div>
+
+                            <div class="mt-16 mb-20">
+                                <h3 class="text-2xl font-bold text-black mb-8">Frequently Asked Questions</h3>
+
+                                <div class="space-y-0">
+                                    <div class="border-t border-gray-200">
+                                        <button class="w-full py-5 flex justify-between items-center text-left">
+                                            <span class="text-[13px] font-bold text-black">Question</span>
+                                            <span class="text-xl font-light text-gray-400">—</span>
+                                        </button>
+                                        <div class="pb-6 border-b border-gray-200">
+                                            <p class="text-[12px] text-gray-600 leading-relaxed max-w-md">
+                                                Lorem Ipsum Dolor Sit Amot, Consectetur Adipiscing Elit, Sed Do Eiusmod
+                                                Tempor Incididunt Ut Labore Et Dolore Magna Aliqua.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="border-b border-gray-200">
+                                        <button class="w-full py-5 flex justify-between items-center text-left group">
+                                            <span class="text-[13px] font-bold text-black">Question</span>
+                                            <span
+                                                class="text-xl font-light text-gray-400 group-hover:text-black">+</span>
+                                        </button>
+                                    </div>
+                                    <div class="border-b border-gray-200">
+                                        <button class="w-full py-5 flex justify-between items-center text-left group">
+                                            <span class="text-[13px] font-bold text-black">Question</span>
+                                            <span
+                                                class="text-xl font-light text-gray-400 group-hover:text-black">+</span>
+                                        </button>
+                                    </div>
+                                    <div class="border-b border-gray-200">
+                                        <button class="w-full py-5 flex justify-between items-center text-left group">
+                                            <span class="text-[13px] font-bold text-black">Question</span>
+                                            <span
+                                                class="text-xl font-light text-gray-400 group-hover:text-black">+</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section class="bg-white text-black py-16">
+        <div class="container mx-auto px-6 md:px-12">
+
+            <div class="flex justify-between items-end mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Best Sellers</h2>
+                <a href="#" class="flex items-center space-x-2 text-sm font-medium hover:opacity-60 transition-opacity">
+                    <span>View All</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <div class="group cursor-pointer">
+                    <div
+                        class="relative bg-[#F5F5F5] aspect-square overflow-hidden flex items-center justify-center p-8">
+                        <span
+                            class="absolute top-4 left-4 bg-white px-3 py-1 text-sm font-bold uppercase tracking-wider shadow-sm">
+                            Bestseller
+                        </span>
+                        <button class="absolute top-4 right-4 text-black hover:scale-110 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg>
+                        </button>
+                        <img src="assets/images/body.png" class="thumb cursor-pointer" alt="Dead Sea Body Scrub"
+                            class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                    </div>
+
+                    <div class="mt-6 space-y-2">
+                        <h3 class="text-lg font-bold leading-tight">Dead Sea Body Scrub (Arabica Coffee)</h3>
+                        <p class="text-gray-600 text-sm">$30.00 USD</p>
+                    </div>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="relative bg-[#F5F5F5] aspect-square flex items-center justify-center p-8">
+                        <span
+                            class="absolute top-4 left-4 bg-white px-3 py-1 text-sm font-bold uppercase tracking-wider">Bestseller</span>
+                        <button class="absolute top-4 right-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6"
+                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg></button>
+                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                    </div>
+                    <div class="mt-6">
+                        <h3 class="text-lg font-bold">Dead Sea Body Scrub (Arabica Coffee)</h3>
+                        <p class="text-gray-600 text-sm">$30.00 USD</p>
+                    </div>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="relative bg-[#F5F5F5] aspect-square flex items-center justify-center p-8">
+                        <span
+                            class="absolute top-4 left-4 bg-white px-3 py-1 text-sm font-bold uppercase tracking-wider">Bestseller</span>
+                        <button class="absolute top-4 right-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6"
+                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg></button>
+                        <img src="assets/images/body.png" class="thumb cursor-pointer">
+                    </div>
+                    <div class="mt-6">
+                        <h3 class="text-lg font-bold">Dead Sea Body Scrub (Arabica Coffee)</h3>
+                        <p class="text-gray-600 text-sm">$30.00 USD</p>
+                    </div>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="relative bg-[#F5F5F5] aspect-square flex items-center justify-center p-8">
+                        <span
+                            class="absolute top-4 left-4 bg-white px-3 py-1 text-sm font-bold uppercase tracking-wider">Bestseller</span>
+                        <button class="absolute top-4 right-4"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6"
+                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                            </svg></button>
+                        <img src="assets/images/body.png" class="thumb cursor-pointer" alt="Dead Sea Body Scrub">
+                    </div>
+                    <div class="mt-6">
+                        <h3 class="text-lg font-bold">Dead Sea Body Scrub (Arabica Coffee)</h3>
+                        <p class="text-gray-600 text-sm">$30.00 USD</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-16 w-full h-[2px] bg-gray-100 relative">
+                <div class="absolute top-0 left-0 w-1/4 h-full bg-black"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-20 pb-10 border-t border-gray-900">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-12 mb-20">
+
+                <div class="space-y-6">
+                    <h4 class="text-sm font-bold uppercase tracking-[0.2em]">Quick Links</h4>
+                    <ul class="space-y-4 text-gray-400 text-sm font-light">
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Partnerships</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-6">
+                    <h4 class="text-sm font-bold uppercase tracking-[0.2em]">Socials</h4>
+                    <ul class="space-y-4 text-gray-400 text-sm font-light">
+                        <li>
+                            <a href="#" class="flex items-center space-x-3 hover:text-white transition-colors">
+                                <span
+                                    class="w-5 h-5 border border-gray-700 rounded-sm flex items-center justify-center text-sm">IG</span>
+                                <span>Instagram</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center space-x-3 hover:text-white transition-colors">
+                                <span
+                                    class="w-5 h-5 border border-gray-700 rounded-sm flex items-center justify-center text-sm">FB</span>
+                                <span>Facebook</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="flex items-center space-x-3 hover:text-white transition-colors">
+                                <span
+                                    class="w-5 h-5 border border-gray-700 rounded-sm flex items-center justify-center text-sm">TK</span>
+                                <span>TikTok</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hidden lg:block"></div>
+
+                <div class="flex justify-start lg:justify-end items-start">
+                    <div class="flex items-center space-x-4">
+                        <img src="assets/images/logo-sealux.png" alt="Sealux Logo" class="h-12 w-auto">
+                        <span class="text-2xl tracking-[0.3em] font-light">SEALUX</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-900 pt-8 text-center">
+                <p class="text-sm text-gray-500 uppercase tracking-[0.2em]">
+                    © 2026 - Sealux
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Add To Cart Mobile -->
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-4 md:hidden z-50">
+        <button class="w-full bg-black text-white py-4 rounded-full text-sm font-bold uppercase tracking-wider">
+            Add to Cart • $30 USD
+        </button>
+    </div>
+
+    <script>
+        document.querySelectorAll('[data-accordion]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+
+                // toggle buka/tutup
+                content.classList.toggle('hidden');
+            });
+        });
+
+        const minus = document.querySelector('.minus');
+        const plus = document.querySelector('.plus');
+        const qty = document.querySelector('.qty');
+
+        let count = 1;
+
+        plus.addEventListener('click', () => {
+            count++;
+            qty.innerText = count;
+        });
+
+        minus.addEventListener('click', () => {
+            if (count > 1) {
+                count--;
+                qty.innerText = count;
+            }
+        });
+
+        const mainImage = document.getElementById('mainImage');
+        const thumbs = document.querySelectorAll('.thumb');
+
+        thumbs.forEach(img => {
+            img.addEventListener('click', () => {
+                mainImage.src = img.src;
+            });
+        });
+
+        const priceEl = document.getElementById('price');
+        const basePrice = 30;
+
+        function updatePrice() {
+            priceEl.innerText = `$${basePrice * count} USD`;
+        }
+
+        plus.addEventListener('click', () => {
+            count++;
+            qty.innerText = count;
+            updatePrice();
+        });
+
+        minus.addEventListener('click', () => {
+            if (count > 1) {
+                count--;
+                qty.innerText = count;
+                updatePrice();
+            }
+        });
+
+        updatePrice();
+    </script>
+
+</body>
+
+</html>
